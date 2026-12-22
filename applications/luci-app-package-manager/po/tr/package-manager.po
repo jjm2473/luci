@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-04-20 13:46+0000\n"
-"Last-Translator: Mustafa Can Elmacı <mustafacan@elmaci.net>\n"
+"PO-Revision-Date: 2026-12-02 14:51+0000\n"
+"Last-Translator: semih <str@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/openwrt/"
 "luciapplicationspackage-manager/tr/>\n"
 "Language: tr\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:900
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:965
@@ -83,7 +83,7 @@ msgstr "Temizle"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1234
 msgid "Configure %s"
-msgstr "%s'yi yapılandır"
+msgstr "Yapılandır: %s"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:786
 msgid "Dependencies"
@@ -91,7 +91,7 @@ msgstr "Bağımlılıklar"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:792
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:999
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1303
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1304
 msgid "Description"
 msgstr "Açıklama"
 
@@ -205,8 +205,8 @@ msgstr "Elle paket yükle"
 msgid "Needs upgrade"
 msgstr "Yükseltme gerekli"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1294
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1312
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1295
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1313
 msgid "Next page"
 msgstr "Sonraki sayfa"
 
@@ -234,7 +234,7 @@ msgstr "Yüklenmedi"
 msgid "OK"
 msgstr "Tamam"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1300
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1301
 msgid "Package name"
 msgstr "Paket adı"
 
@@ -242,8 +242,8 @@ msgstr "Paket adı"
 msgid "Package name or URL…"
 msgstr "Paket adı veya URL…"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1292
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1310
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1293
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1311
 msgid "Previous page"
 msgstr "Önceki sayfa"
 
@@ -265,8 +265,7 @@ msgstr "Kaldır…"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:779
 msgid "Require approx. %1024mB size for %d package(s) to install."
-msgstr ""
-"%d paket(ler)ini yüklemek için yaklaşık %1024mB boyutunda alan gerekli."
+msgstr "Kurulum için yaklaşık %1024mB alan gerekli (%d paket)."
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:553
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:571
@@ -304,7 +303,7 @@ msgstr "Yapılandırma verisi kaydediliyor…"
 msgid "Size"
 msgstr "Boyut"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1302
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1303
 msgid "Size (%s)"
 msgstr "Boyut (%s)"
 
@@ -380,7 +379,7 @@ msgstr "Paket Yükle…"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:799
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1006
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1301
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1302
 msgid "Version"
 msgstr "Sürüm"
 
